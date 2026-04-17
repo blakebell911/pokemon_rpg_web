@@ -1,0 +1,294 @@
+{
+  "906": {
+    "dex_id": 906, "name": "Sprigatito",
+    "types": ["Grass"],
+    "base_stats": {"hp":40,"attack":61,"defense":54,"sp_attack":45,"sp_defense":45,"speed":65},
+    "default_tera_type": "Grass",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":1,"move_id":"growl"},
+      {"level":5,"move_id":"leafage"},{"level":10,"move_id":"tail-whip"},
+      {"level":15,"move_id":"magical-leaf"},{"level":22,"move_id":"trailblaze"},
+      {"level":30,"move_id":"razor-leaf"},{"level":38,"move_id":"play-rough"}
+    ],
+    "abilities": ["Overgrow"], "hidden_ability": "Protean",
+    "catch_rate": 45, "base_exp": 62, "evolves_to": 907, "evolve_level": 16
+  },
+  "907": {
+    "dex_id": 907, "name": "Floragato",
+    "types": ["Grass"],
+    "base_stats": {"hp":61,"attack":80,"defense":63,"sp_attack":60,"sp_defense":63,"speed":83},
+    "default_tera_type": "Grass",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":1,"move_id":"growl"},
+      {"level":5,"move_id":"leafage"},{"level":15,"move_id":"magical-leaf"},
+      {"level":22,"move_id":"trailblaze"},{"level":30,"move_id":"razor-leaf"},
+      {"level":38,"move_id":"play-rough"},{"level":42,"move_id":"flower-trick"}
+    ],
+    "abilities": ["Overgrow"], "hidden_ability": "Protean",
+    "catch_rate": 45, "base_exp": 144, "evolves_to": 908, "evolve_level": 36
+  },
+  "908": {
+    "dex_id": 908, "name": "Meowscarada",
+    "types": ["Grass", "Dark"],
+    "base_stats": {"hp":76,"attack":110,"defense":70,"sp_attack":81,"sp_defense":70,"speed":123},
+    "default_tera_type": "Grass",
+    "learnset": [
+      {"level":1,"move_id":"magical-leaf"},{"level":1,"move_id":"quick-attack"},
+      {"level":36,"move_id":"flower-trick"},{"level":42,"move_id":"dark-pulse"},
+      {"level":48,"move_id":"play-rough"},{"level":54,"move_id":"petal-blizzard"}
+    ],
+    "abilities": ["Overgrow"], "hidden_ability": "Protean",
+    "catch_rate": 45, "base_exp": 265
+  },
+  "909": {
+    "dex_id": 909, "name": "Fuecoco",
+    "types": ["Fire"],
+    "base_stats": {"hp":67,"attack":45,"defense":45,"sp_attack":68,"sp_defense":45,"speed":36},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"scratch"},{"level":1,"move_id":"growl"},
+      {"level":5,"move_id":"ember"},{"level":10,"move_id":"leer"},
+      {"level":15,"move_id":"flame-charge"},{"level":22,"move_id":"bite"},
+      {"level":30,"move_id":"flamethrower"},{"level":38,"move_id":"will-o-wisp"}
+    ],
+    "abilities": ["Blaze"], "hidden_ability": "Unaware",
+    "catch_rate": 45, "base_exp": 62, "evolves_to": 910, "evolve_level": 16
+  },
+  "910": {
+    "dex_id": 910, "name": "Crocalor",
+    "types": ["Fire"],
+    "base_stats": {"hp":81,"attack":55,"defense":58,"sp_attack":90,"sp_defense":58,"speed":49},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"scratch"},{"level":5,"move_id":"ember"},
+      {"level":15,"move_id":"flame-charge"},{"level":22,"move_id":"bite"},
+      {"level":30,"move_id":"flamethrower"},{"level":38,"move_id":"will-o-wisp"},
+      {"level":42,"move_id":"torch-song"},{"level":46,"move_id":"shadow-ball"}
+    ],
+    "abilities": ["Blaze"], "hidden_ability": "Unaware",
+    "catch_rate": 45, "base_exp": 144, "evolves_to": 911, "evolve_level": 36
+  },
+  "911": {
+    "dex_id": 911, "name": "Skeledirge",
+    "types": ["Fire", "Ghost"],
+    "base_stats": {"hp":104,"attack":75,"defense":100,"sp_attack":110,"sp_defense":75,"speed":66},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"ember"},{"level":1,"move_id":"shadow-ball"},
+      {"level":36,"move_id":"torch-song"},{"level":42,"move_id":"hex"},
+      {"level":48,"move_id":"flamethrower"},{"level":54,"move_id":"fire-blast"},
+      {"level":60,"move_id":"bitter-malice"}
+    ],
+    "abilities": ["Blaze"], "hidden_ability": "Unaware",
+    "catch_rate": 45, "base_exp": 265
+  },
+  "912": {
+    "dex_id": 912, "name": "Quaxly",
+    "types": ["Water"],
+    "base_stats": {"hp":55,"attack":65,"defense":45,"sp_attack":50,"sp_defense":45,"speed":50},
+    "default_tera_type": "Water",
+    "learnset": [
+      {"level":1,"move_id":"pound"},{"level":1,"move_id":"growl"},
+      {"level":5,"move_id":"water-gun"},{"level":10,"move_id":"tail-whip"},
+      {"level":15,"move_id":"aqua-jet"},{"level":22,"move_id":"quick-attack"},
+      {"level":30,"move_id":"liquidation"},{"level":38,"move_id":"acrobatics"}
+    ],
+    "abilities": ["Torrent"], "hidden_ability": "Moxie",
+    "catch_rate": 45, "base_exp": 62, "evolves_to": 913, "evolve_level": 16
+  },
+  "913": {
+    "dex_id": 913, "name": "Quaxwell",
+    "types": ["Water"],
+    "base_stats": {"hp":70,"attack":85,"defense":65,"sp_attack":65,"sp_defense":60,"speed":65},
+    "default_tera_type": "Water",
+    "learnset": [
+      {"level":1,"move_id":"pound"},{"level":5,"move_id":"water-gun"},
+      {"level":15,"move_id":"aqua-jet"},{"level":22,"move_id":"quick-attack"},
+      {"level":30,"move_id":"liquidation"},{"level":38,"move_id":"acrobatics"},
+      {"level":42,"move_id":"aqua-step"},{"level":46,"move_id":"close-combat"}
+    ],
+    "abilities": ["Torrent"], "hidden_ability": "Moxie",
+    "catch_rate": 45, "base_exp": 144, "evolves_to": 914, "evolve_level": 36
+  },
+  "914": {
+    "dex_id": 914, "name": "Quaquaval",
+    "types": ["Water", "Fighting"],
+    "base_stats": {"hp":85,"attack":120,"defense":80,"sp_attack":85,"sp_defense":75,"speed":85},
+    "default_tera_type": "Water",
+    "learnset": [
+      {"level":1,"move_id":"water-gun"},{"level":1,"move_id":"quick-attack"},
+      {"level":36,"move_id":"aqua-step"},{"level":42,"move_id":"close-combat"},
+      {"level":48,"move_id":"liquidation"},{"level":54,"move_id":"surf"},
+      {"level":60,"move_id":"hydro-pump"}
+    ],
+    "abilities": ["Torrent"], "hidden_ability": "Moxie",
+    "catch_rate": 45, "base_exp": 265
+  },
+  "915": {
+    "dex_id": 915, "name": "Lechonk",
+    "types": ["Normal"],
+    "base_stats": {"hp":54,"attack":45,"defense":40,"sp_attack":35,"sp_defense":45,"speed":35},
+    "default_tera_type": "Normal",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":1,"move_id":"tail-whip"},
+      {"level":5,"move_id":"body-slam"},{"level":10,"move_id":"leer"},
+      {"level":15,"move_id":"bite"},{"level":22,"move_id":"hyper-voice"}
+    ],
+    "abilities": ["Aroma Veil", "Gluttony"], "hidden_ability": "Thick Fat",
+    "catch_rate": 255, "base_exp": 49, "evolves_to": 916, "evolve_level": 18
+  },
+  "916": {
+    "dex_id": 916, "name": "Oinkologne",
+    "types": ["Normal"],
+    "base_stats": {"hp":110,"attack":100,"defense":75,"sp_attack":59,"sp_defense":80,"speed":65},
+    "default_tera_type": "Normal",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":5,"move_id":"body-slam"},
+      {"level":18,"move_id":"hyper-voice"},{"level":26,"move_id":"play-rough"},
+      {"level":34,"move_id":"shadow-ball"}
+    ],
+    "abilities": ["Aroma Veil", "Gluttony"], "hidden_ability": "Thick Fat",
+    "catch_rate": 100, "base_exp": 158
+  },
+  "921": {
+    "dex_id": 921, "name": "Pawmi",
+    "types": ["Electric"],
+    "base_stats": {"hp":45,"attack":50,"defense":20,"sp_attack":40,"sp_defense":25,"speed":60},
+    "default_tera_type": "Electric",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":1,"move_id":"growl"},
+      {"level":5,"move_id":"nuzzle"},{"level":10,"move_id":"quick-attack"},
+      {"level":18,"move_id":"spark"},{"level":24,"move_id":"thunder-punch"}
+    ],
+    "abilities": ["Static", "Natural Cure"], "hidden_ability": "Iron Fist",
+    "catch_rate": 190, "base_exp": 52, "evolves_to": 922, "evolve_level": 18
+  },
+  "922": {
+    "dex_id": 922, "name": "Pawmo",
+    "types": ["Electric", "Fighting"],
+    "base_stats": {"hp":60,"attack":75,"defense":40,"sp_attack":50,"sp_defense":40,"speed":85},
+    "default_tera_type": "Electric",
+    "learnset": [
+      {"level":1,"move_id":"nuzzle"},{"level":5,"move_id":"quick-attack"},
+      {"level":18,"move_id":"spark"},{"level":24,"move_id":"thunder-punch"},
+      {"level":30,"move_id":"arm-thrust"},{"level":36,"move_id":"close-combat"}
+    ],
+    "abilities": ["Volt Absorb", "Natural Cure"], "hidden_ability": "Iron Fist",
+    "catch_rate": 80, "base_exp": 123, "evolves_to": 923, "evolve_level": 32
+  },
+  "923": {
+    "dex_id": 923, "name": "Pawmot",
+    "types": ["Electric", "Fighting"],
+    "base_stats": {"hp":70,"attack":115,"defense":70,"sp_attack":70,"sp_defense":60,"speed":105},
+    "default_tera_type": "Electric",
+    "learnset": [
+      {"level":1,"move_id":"thunder-punch"},{"level":1,"move_id":"arm-thrust"},
+      {"level":32,"move_id":"close-combat"},{"level":40,"move_id":"thunderbolt"},
+      {"level":48,"move_id":"thunder-wave"}
+    ],
+    "abilities": ["Volt Absorb", "Natural Cure"], "hidden_ability": "Iron Fist",
+    "catch_rate": 45, "base_exp": 245
+  },
+  "924": {
+    "dex_id": 924, "name": "Nymble",
+    "types": ["Bug"],
+    "base_stats": {"hp":33,"attack":46,"defense":40,"sp_attack":21,"sp_defense":25,"speed":55},
+    "default_tera_type": "Bug",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":5,"move_id":"bug-bite"},
+      {"level":12,"move_id":"quick-attack"},{"level":18,"move_id":"acrobatics"}
+    ],
+    "abilities": ["Swarm", "Tinted Lens"], "hidden_ability": "Guts",
+    "catch_rate": 190, "base_exp": 52, "evolves_to": 925, "evolve_level": 24
+  },
+  "925": {
+    "dex_id": 925, "name": "Lokix",
+    "types": ["Bug", "Dark"],
+    "base_stats": {"hp":71,"attack":102,"defense":78,"sp_attack":52,"sp_defense":55,"speed":92},
+    "default_tera_type": "Bug",
+    "learnset": [
+      {"level":1,"move_id":"bug-bite"},{"level":1,"move_id":"quick-attack"},
+      {"level":24,"move_id":"acrobatics"},{"level":30,"move_id":"crunch"},
+      {"level":38,"move_id":"leech-life"},{"level":44,"move_id":"dark-pulse"}
+    ],
+    "abilities": ["Swarm", "Tinted Lens"], "hidden_ability": "Guts",
+    "catch_rate": 45, "base_exp": 175
+  },
+  "935": {
+    "dex_id": 935, "name": "Nacli",
+    "types": ["Rock"],
+    "base_stats": {"hp":55,"attack":55,"defense":75,"sp_attack":35,"sp_defense":35,"speed":25},
+    "default_tera_type": "Rock",
+    "learnset": [
+      {"level":1,"move_id":"tackle"},{"level":1,"move_id":"leer"},
+      {"level":5,"move_id":"rock-throw"},{"level":12,"move_id":"body-slam"},
+      {"level":20,"move_id":"rock-slide"}
+    ],
+    "abilities": ["Purifying Salt", "Sturdy"], "hidden_ability": "Clear Body",
+    "catch_rate": 255, "base_exp": 58, "evolves_to": 936, "evolve_level": 24
+  },
+  "936": {
+    "dex_id": 936, "name": "Naclstack",
+    "types": ["Rock"],
+    "base_stats": {"hp":100,"attack":70,"defense":100,"sp_attack":45,"sp_defense":55,"speed":35},
+    "default_tera_type": "Rock",
+    "learnset": [
+      {"level":1,"move_id":"rock-throw"},{"level":1,"move_id":"body-slam"},
+      {"level":20,"move_id":"rock-slide"},{"level":30,"move_id":"stone-edge"}
+    ],
+    "abilities": ["Purifying Salt", "Sturdy"], "hidden_ability": "Clear Body",
+    "catch_rate": 120, "base_exp": 145, "evolves_to": 937, "evolve_level": 38
+  },
+  "937": {
+    "dex_id": 937, "name": "Garganacl",
+    "types": ["Rock"],
+    "base_stats": {"hp":130,"attack":105,"defense":145,"sp_attack":68,"sp_defense":95,"speed":35},
+    "default_tera_type": "Rock",
+    "learnset": [
+      {"level":1,"move_id":"rock-throw"},{"level":1,"move_id":"body-slam"},
+      {"level":38,"move_id":"stone-edge"},{"level":44,"move_id":"rock-slide"},
+      {"level":50,"move_id":"body-slam"}
+    ],
+    "abilities": ["Purifying Salt", "Sturdy"], "hidden_ability": "Clear Body",
+    "catch_rate": 45, "base_exp": 275
+  },
+  "938": {
+    "dex_id": 938, "name": "Charcadet",
+    "types": ["Fire"],
+    "base_stats": {"hp":40,"attack":50,"defense":40,"sp_attack":70,"sp_defense":40,"speed":35},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"ember"},{"level":1,"move_id":"leer"},
+      {"level":8,"move_id":"will-o-wisp"},{"level":16,"move_id":"flame-charge"},
+      {"level":22,"move_id":"shadow-ball"}
+    ],
+    "abilities": ["Flash Fire"], "hidden_ability": "Flame Body",
+    "catch_rate": 45, "base_exp": 51
+  },
+  "939": {
+    "dex_id": 939, "name": "Armarouge",
+    "types": ["Fire", "Psychic"],
+    "base_stats": {"hp":85,"attack":60,"defense":100,"sp_attack":125,"sp_defense":80,"speed":75},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"ember"},{"level":1,"move_id":"shadow-ball"},
+      {"level":28,"move_id":"flamethrower"},{"level":35,"move_id":"will-o-wisp"},
+      {"level":42,"move_id":"fire-blast"}
+    ],
+    "abilities": ["Flash Fire"], "hidden_ability": "Weak Armor",
+    "catch_rate": 10, "base_exp": 243
+  },
+  "940": {
+    "dex_id": 940, "name": "Ceruledge",
+    "types": ["Fire", "Ghost"],
+    "base_stats": {"hp":75,"attack":125,"defense":80,"sp_attack":60,"sp_defense":100,"speed":85},
+    "default_tera_type": "Fire",
+    "learnset": [
+      {"level":1,"move_id":"ember"},{"level":1,"move_id":"shadow-ball"},
+      {"level":28,"move_id":"bitter-malice"},{"level":35,"move_id":"will-o-wisp"},
+      {"level":42,"move_id":"hex"},{"level":48,"move_id":"crunch"}
+    ],
+    "abilities": ["Flash Fire"], "hidden_ability": "Weak Armor",
+    "catch_rate": 10, "base_exp": 243
+  }
+}

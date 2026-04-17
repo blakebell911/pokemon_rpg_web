@@ -1,0 +1,17 @@
+{
+  "rival_1": {
+    "name": "Nemona",
+    "class": "Rival",
+    "team": [
+      {"species_id": 912, "level": 5, "moves": ["pound","water-gun","tail-whip","growl"], "tera_type": "Water"}
+    ]
+  },
+  "trainer_1": {
+    "name": "Youngster Jake",
+    "class": "Youngster",
+    "team": [
+      {"species_id": 915, "level": 4, "moves": ["tackle","tail-whip","body-slam"], "tera_type": "Normal"},
+      {"species_id": 924, "level": 5, "moves": ["tackle","bug-bite"], "tera_type": "Bug"}
+    ]
+  }
+}

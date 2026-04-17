@@ -1,0 +1,10 @@
+{
+  "route_1": {
+    "grass": [
+      {"species_id": 915, "min_level": 2, "max_level": 5, "weight": 30},
+      {"species_id": 924, "min_level": 2, "max_level": 5, "weight": 25},
+      {"species_id": 921, "min_level": 3, "max_level": 6, "weight": 25},
+      {"species_id": 935, "min_level": 3, "max_level": 6, "weight": 20}
+    ]
+  }
+}
